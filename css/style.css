@@ -1,0 +1,238 @@
+:root{
+    --creme: #f6f0e5;
+    --tomate: #9f292d;
+    --pesto: #365b43;
+    --ardoise: #242421;
+    --craie: #fffdf8;
+    --texte: 'Arial', sans-serif;
+    --titre: 'Playfair Display', serif;
+}
+
+body{
+    width: 100%;
+    height: 100%;
+    margin: 0 auto;
+    background-color: var(--creme);
+    font-family: var(--texte);
+    text-align: justify;
+}
+
+header{
+    width: 100%;
+    height: 80px;
+    background-color: var(--craie);
+    border-bottom: 1px solid #e7e0d3;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo{
+    font-family: 'Playfair Display', serif;
+    font-weight: 800;
+    font-size: 30px;
+    letter-spacing: -1.5px;
+    padding-left: 20px;
+}
+
+.logo a{
+    background: linear-gradient(to right, var(--tomate), var(--pesto));
+    background-clip: text;
+    color: transparent;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-right: 55px;
+}
+
+nav ul{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+nav li{
+    list-style: none;
+    font-family: var(--texte);
+    font-size: 1rem;
+    color: var(--ardoise);
+}
+
+nav a:hover{
+    color: var(--tomate);
+    transition: 0,3s;
+}
+
+#btn_reservation{
+    margin-left: 30px;
+}
+
+h1, h2, h3{
+    font-family: var(--titre);
+    color: var(--tomate);
+    margin: 50px;
+    text-align: center;
+    font-style: italic;
+}
+
+h1{
+    font-size: 2.5rem;
+}
+
+h2{
+    font-size: 2rem;
+}
+
+h3{
+    font-size: 1.5rem;
+}
+
+a{
+    text-decoration: none;
+    color: var(--ardoise);
+}
+
+hr{
+    width: 60%;
+    border: solid 0.5px var(--pesto);
+}
+
+#bienvenue{
+    width: 100%;
+    height: auto;
+    background-image: url('../assets/background-pizzeria.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+}
+
+.présentation{
+    width: 35%;
+    height: 100%;
+    background-color: var(--creme);
+    color: var(--ardoise);
+    justify-content: center;
+    align-items: center;
+}
+
+.présentation p{
+    font-size: 1rem;
+    width: 70%;
+    height: auto;
+    margin: 0 auto;
+}
+
+button{
+    width: 100px;
+    height: 40px;
+    background-color: var(--tomate);
+    cursor: pointer;
+    border: none;
+    border-radius: 25px;
+    margin: auto;
+    color: var(--craie);
+}
+
+button a{
+    color: var(--craie);
+    text-decoration: none;
+}
+
+button:hover{
+    background-color: var(--pesto);
+    transition: 0.3s;
+}
+
+.voir_menu{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 32px;
+    padding-bottom: 20px;
+}
+
+#valeurs{
+    width: 100%;
+    height: auto;
+    background-color: var(--ardoise);
+    color: var(--craie);
+    display: flex;
+    align-items: center;
+}
+
+.desc_valeurs{
+    width: 85%;
+    height: auto;
+    margin: 0 auto;
+    padding-bottom: 30px;
+}
+
+.desc_valeurs p{
+    width: 60%;
+    float: right;
+    margin-right: 50px;
+}
+
+.menu_grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    width: 75%;
+    margin: auto;
+    padding-bottom: 30px;
+}
+
+.pizza_card {
+    background: var(--ardoise);
+    color: var(--craie);
+    padding: 10px;
+    position: relative;
+    border-radius: 15px;
+}
+
+.pizza_card img{
+    width: 300px;
+    height: 300px;
+    border-radius: 15px;
+}
+
+.pizza_titre {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.prix{
+    color: var(--red);
+    font-weight: 700;
+    font-size: 14px;
+}
+
+#btn_ajouter{
+    float: right;
+}
+
+footer{
+    width: 100%;
+    height: 40px;
+    background-color: var(--pesto);
+    color: var(--craie);
+    display: flex;
+    align-items: center;
+}
+
+footer a{
+    color: var(--craie);
+    text-decoration: none;
+    margin: 0 auto;
+}
+
+footer a:hover{
+    text-decoration: underline;
+}
