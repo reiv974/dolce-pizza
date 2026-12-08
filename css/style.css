@@ -92,6 +92,14 @@ h3{
     font-size: 1.5rem;
 }
 
+h4{
+    font-size: 1.2rem;
+    font-style: italic;
+    font-family: var(--titre);
+    color: var(--creme);
+    margin-right: 10px;
+}
+
 a{
     text-decoration: none;
     color: var(--ardoise);
@@ -190,7 +198,7 @@ button:hover{
 
 .pizza_card {
     background: var(--ardoise);
-    color: var(--craie);
+    color: var(--creme);
     padding: 10px;
     position: relative;
     border-radius: 15px;
@@ -209,13 +217,22 @@ button:hover{
 }
 
 .prix{
-    color: var(--red);
+    color: var(--tomate);
     font-weight: 700;
     font-size: 14px;
 }
 
 #btn_ajouter{
-    float: right;
+    position: relative;
+    bottom: 0px;
+    left: 180px;
+}
+
+@media screen and (max-width: 768px) {
+  .menu_grid {
+    flex-direction: column;
+    grid-template-columns: repeat(1, 1fr);
+  }
 }
 
 footer{
