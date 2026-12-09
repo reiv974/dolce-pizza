@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dolce Pizza • Contact & Réservation</title>
-    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
     <header>
@@ -44,21 +44,7 @@
                 </div>
                 <div class="formulaire_champ">
                     <label for="personnes">Nombre de personnes *</label>
-                    <select id="personnes" name="personnes" required>
-                        <option value="">Choisir un nombre de personnes</option>
-                        <option>1 personne</option>
-                        <option>2 personnes</option>
-                        <option>3 personnes</option>
-                        <option>4 personnes</option>
-                        <option>5 personnes</option>
-                        <option>6 personnes</option>
-                        <option>7 personnes</option>
-                        <option>8 personnes</option>
-                        <option>9 personnes</option>
-                        <option>10 personnes</option>
-                        <option>11 personnes</option>
-                        <option>12 personnes</option>
-                    </select>
+                    <input type="number" id="personnes" name="personnes" min="1" max="12" placeholder="Indiquer un nombre" required>
                 </div>
                 <div class="formulaire_champ">
                     <label for="message">Un message ?</label>
@@ -68,9 +54,8 @@
                 </div>
             </form>
     </section>
+    <footer>
+        <p>&copy; 2026 Dolce Pizza. Nîmes (30000), Gard.</p>
+    </footer>
 </body>
-<footer>
-    <p>&copy; 2026 Dolce Pizza.</p>
-    <a href="contact.html">Contactez-nous</a>
-</footer>
 </html>
