@@ -20,6 +20,75 @@
             <button id="btn_reservation"><a href="contact.html">Réserver</a></button>
         </nav>
     </header>
+    <section id="formulaire">
+        <h2>Réservation</h2>
+        <div class="reservation">
+            <form>
+                <form action="#" method="POST">
+
+        <div class="form-group">
+            <label for="nom">Votre Nom et prénom *</label>
+            <input type="text" id="nom" name="nom"
+                   placeholder="Votre nom" required>
+        </div>
+
+        <div class="form-group">
+            <label for="telephone">Votre Numéro de téléphone *</label>
+            <input type="tel" id="telephone" name="telephone"
+                   placeholder="06 00 00 00 00" required>
+        </div>
+
+        <div class="form-row">
+
+            <div class="form-group">
+                <label for="date">Jour *</label>
+                <input type="date" id="date" name="date" required>
+            </div>
+
+            <div class="form-group">
+                <label for="heure">Heure *</label>
+                <select id="heure" name="heure" required>
+                    <option value="">Choisir</option>
+                    <option>11:30</option>
+                    <option>12:00</option>
+                    <option>12:30</option>
+                    <option>13:00</option>
+                    <option>19:00</option>
+                    <option>19:30</option>
+                    <option>20:00</option>
+                    <option>20:30</option>
+                    <option>21:00</option>
+                    <option>21:30</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div class="form-group">
+            <label for="personnes">Nombre de personnes *</label>
+            <select id="personnes" name="personnes" required>
+                <option value="">Choisir</option>
+                <option>1 personne</option>
+                <option>2 personnes</option>
+                <option>3 personnes</option>
+                <option>4 personnes</option>
+                <option>5 personnes</option>
+                <option>6 personnes</option>
+                <option>7 personnes</option>
+                <option>8 personnes</option>
+                <option>Plus de 8 personnes</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Un message ?</label>
+            <textarea id="message" name="message"
+                      placeholder="Votre message..."></textarea>
+        </div>
+
+        <button type="submit" id="btn_confirmation">Confirmer ma réservation</button>
+        </div>
+    </section>
 </body>
 <footer>
     <p>&copy; 2026 Dolce Pizza.</p>
