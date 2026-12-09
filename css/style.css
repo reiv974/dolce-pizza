@@ -72,16 +72,20 @@ nav a:hover{
     margin-left: 30px;
 }
 
+#btn_reservation a{
+    color: var(--creme);
+}
+
 h1, h2, h3{
     font-family: var(--titre);
     color: var(--tomate);
-    margin: 50px;
+    margin: 30px;
     text-align: center;
-    font-style: italic;
 }
 
 h1{
     font-size: 2.5rem;
+    font-style: italic;
 }
 
 h2{
@@ -90,14 +94,6 @@ h2{
 
 h3{
     font-size: 1.5rem;
-}
-
-h4{
-    font-size: 1.2rem;
-    font-style: italic;
-    font-family: var(--titre);
-    color: var(--creme);
-    margin-right: 10px;
 }
 
 a{
@@ -121,12 +117,13 @@ hr{
 }
 
 .présentation{
-    width: 35%;
+    width: 37%;
     height: 100%;
     background-color: var(--creme);
     color: var(--ardoise);
     justify-content: center;
     align-items: center;
+    padding: 20px;
 }
 
 .présentation p{
@@ -165,83 +162,210 @@ button:hover{
     padding-bottom: 20px;
 }
 
+.séparateur{
+    width: 100%;
+    background-color: var(--pesto);
+    color: var(--creme);
+    font-family: var(--titre);
+    padding: 10px 0px;
+    text-align: center;
+    font-size: 1.2rem;
+}
+
 #valeurs{
     width: 100%;
     height: auto;
     background-color: var(--ardoise);
     color: var(--craie);
-    display: flex;
-    align-items: center;
+    margin-bottom: -30px;
 }
 
 .desc_valeurs{
-    width: 85%;
+    width: 80%;
     height: auto;
     margin: 0 auto;
-    padding-bottom: 30px;
-}
-
-.desc_valeurs p{
-    width: 60%;
-    float: right;
-    margin-right: 50px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 30px 0px;
+    align-items: center;
 }
 
 .menu_grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 20px;
-    width: 75%;
-    margin: auto;
+    width: 77%;
+    margin: 0 auto;
     padding-bottom: 30px;
 }
 
-.pizza_card {
-    background: var(--ardoise);
-    color: var(--creme);
-    padding: 10px;
+.carte_article {
+    background: var(--craie);
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,.05);
+    transition: .3s;
+    padding-bottom: 20px;
     position: relative;
-    border-radius: 15px;
 }
 
-.pizza_card img{
-    width: 300px;
-    height: 300px;
-    border-radius: 15px;
+.carte_article:hover {
+    transform: translateY(-5px);
 }
 
-.pizza_titre {
+.carte_article img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.article_info{
+    width: 80%;
+    margin: 0 auto;
+    padding-bottom: 40px;
+}
+
+.article_titre {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
+    font-size: 1.2rem;
+    font-style: italic;
+    font-family: var(--titre);
+    color: var(--pesto);
 }
 
-.prix{
+.article_prix{
     color: var(--tomate);
     font-weight: 700;
-    font-size: 14px;
+    font-size: 1.2rem;
 }
 
 #btn_ajouter{
-    position: relative;
-    bottom: 0px;
-    left: 180px;
+    position: absolute;
+    bottom: 5%;
+    left: 60%;
 }
 
-@media screen and (max-width: 768px) {
-  .menu_grid {
-    flex-direction: column;
-    grid-template-columns: repeat(1, 1fr);
-  }
+.galerie_grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 70px;
+    width: 60%;
+    margin: 0 auto;
+    padding-bottom: 30px;
+    justify-content: center;
+}
+
+.photo{
+    width: 300px;
+    height: 300px;
+    box-shadow: 0 4px 15px var(--ardoise);
+    cursor: pointer;
+}
+
+.photo img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#lightbox {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.9);
+  justify-content: center;
+  align-items: center;
+}
+
+#imageAgrandie {
+  max-width: 85%;
+  max-height: 85%;
+}
+
+.fermer {
+  position: absolute;
+  top: 20px;
+  right: 35px;
+  color: var(--craie);
+  font-size: 40px;
+  cursor: pointer;
+}
+
+.photo:hover{
+    transform: translateY(-5px);
+}
+
+.reservation{
+    background-color: var(--craie);
+    max-width: 600px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.07);
+}
+
+.formulaire_champ{
+    margin-bottom: 20px;
+}
+
+#btn_confirmation{
+    width: 100%;
+}
+
+label{
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+input, select, textarea{
+    width: 90%;
+    padding: 13px 15px;
+    border: 1px solid #dedede;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    background: #fff;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, select:focus, textarea:focus{
+    border-color: #52775d;
+    box-shadow: 0 0 0 3px rgba(82,119,93,0.1);
+}
+
+.date_heure{
+    width: 94.5%;
+    display: flex;
+    gap: 15px;
+}
+
+.date_heure .formulaire_champ{
+    flex: 1;
+    min-width: 0;
+}
+
+textarea{
+    resize: vertical;
+    min-height: 110px;
 }
 
 footer{
     width: 100%;
     height: 40px;
-    background-color: var(--pesto);
+    background-color: var(--tomate);
     color: var(--craie);
     display: flex;
     align-items: center;
+    margin-top: 30px;
 }
 
 footer a{
@@ -252,4 +376,65 @@ footer a{
 
 footer a:hover{
     text-decoration: underline;
+}
+
+@media screen and (max-width: 768px) {
+    .présentation{
+        width: 100%;
+        background-color: rgb(246,240,229, 0.8);
+    }
+
+    .séparateur p{
+        font-size: 1rem;
+        overflow: hidden;
+    }
+
+    .desc_valeurs{
+        grid-template-columns: repeat(1, 2fr);
+    }
+
+    .desc_valeurs img{
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .menu_grid {
+        flex-direction: column;
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .carte_article img{
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .galerie_grid{
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .reservation {
+        padding: 30px 20px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1024px){
+    .menu_grid {
+        flex-direction: column;
+        grid-template-columns: repeat(2, 1fr);
+    }
+  
+    .desc_valeurs img{
+        width: 80%;
+        object-fit: cover;
+    }
+
+    .galerie_grid{
+        grid-template-columns: repeat(2, 1fr);
+  }
 }
