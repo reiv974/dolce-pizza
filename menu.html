@@ -9,9 +9,14 @@
 <body>
     <header>
         <div class="logo">
-            <a href="accueil.html">dolce pizza</a>
+            <a href="index.html">dolce pizza</a>
         </div>
-        <nav>
+        <button id="menu_burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav id="nav_menu">
             <ul>
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="menu.html">Menu</a></li>
@@ -192,8 +197,16 @@
             </article>
         </div>
     </section>
+    <div id="panier">
+        <button id="btn_panier" aria-label="Ouvrir le panier" aria-expanded="false">Voir votre commande</button>
+        <div id="commande">
+            <p id="article_commande"></p><hr/>
+            <p id="total">Total : 0€</p>
+        </div>
+    </div>
     <footer>
         <p>&copy; 2026 Dolce Pizza. Nîmes (30000), Gard.</p>
     </footer>
+    <script src="./js/script.js"></script>
 </body>
 </html>

@@ -9,9 +9,14 @@
 <body>
     <header>
         <div class="logo">
-            <a href="accueil.html">dolce pizza</a>
+            <a href="index.html">dolce pizza</a>
         </div>
-        <nav>
+        <button id="menu_burger" aria-label="Ouvrir le menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav id="nav_menu">
             <ul>
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="menu.html">Menu</a></li>
@@ -23,24 +28,29 @@
     <h2>✳ Notre Galerie ✳</h2><hr/><br/>
     <div class="galerie_grid">
         <div class="photo">
-            <img src="./assets/illustration pizza_1.jpg" alt="Illustration pizza 1">
+            <img src="./assets/illustration pizza_1.jpg" alt="Illustration pizza 1" onclick="ouvrirLightbox(this.src)">
         </div>
         <div class="photo">
-            <img src="./assets/illustration pizza_2.jpg" alt="Illustration pizza 2">
+            <img src="./assets/illustration pizza_2.jpg" alt="Illustration pizza 2" onclick="ouvrirLightbox(this.src)">
         </div>
         <div class="photo">
-            <img src="./assets/illustration pizza_3.jpg" alt="Illustration pizza 3">
+            <img src="./assets/illustration pizza_3.jpg" alt="Illustration pizza 3" onclick="ouvrirLightbox(this.src)">
         </div>
         <div class="photo">
-            <img src="./assets/illustration pizza_4.jpg" alt="Illustration pizza 4">
+            <img src="./assets/illustration pizza_4.jpg" alt="Illustration pizza 4" onclick="ouvrirLightbox(this.src)">
         </div>
         <div class="photo">
-            <img src="./assets/illustration pizza_5.jpg" alt="Illustration pizza 5">
+            <img src="./assets/illustration pizza_5.jpg" alt="Illustration pizza 5" onclick="ouvrirLightbox(this.src)">
         </div>
         <div class="photo" >
-            <img src="./assets/illustration pizza_6.jpg" alt="Illustration pizza 6">
+            <img src="./assets/illustration pizza_6.jpg" alt="Illustration pizza 6" onclick="ouvrirLightbox(this.src)">
         </div>
     </div><hr/>
+    <div id="lightbox" onclick="fermerLightbox()">
+        <span class="fermer">&times;</span>
+        <img id="imageAgrandie">
+    </div>
+    <script src="./js/script.js"></script>
     <footer>
         <p>&copy; 2026 Dolce Pizza. Nîmes (30000), Gard.</p>
     </footer>

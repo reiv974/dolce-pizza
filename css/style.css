@@ -17,6 +17,7 @@ body{
     text-align: justify;
 }
 
+/*CSS du header*/
 header{
     width: 100%;
     height: 80px;
@@ -41,14 +42,45 @@ header{
     color: transparent;
 }
 
-nav{
+#menu_burger{
+    width: 45px;
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+#menu_burger span {
+    width: 30px;
+    height: 3px;
+    background-color: var(--pesto);
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+#menu_burger.ouvert span:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+}
+
+#menu_burger.ouvert span:nth-child(2) {
+    opacity: 0;
+}
+
+#menu_burger.ouvert span:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+}
+
+#nav_menu{
     display: flex;
     align-items: center;
     justify-content: space-around;
     margin-right: 55px;
 }
 
-nav ul{
+#nav_menu ul{
     width: 100%;
     height: 100%;
     display: flex;
@@ -56,14 +88,14 @@ nav ul{
     gap: 50px;
 }
 
-nav li{
+#nav_menu li{
     list-style: none;
     font-family: var(--texte);
     font-size: 1rem;
     color: var(--ardoise);
 }
 
-nav a:hover{
+#nav_menu a:hover{
     color: var(--tomate);
     transition: 0,3s;
 }
@@ -71,11 +103,30 @@ nav a:hover{
 #btn_reservation{
     margin-left: 30px;
 }
-
-#btn_reservation a{
+#btn_reservation a:hover{
     color: var(--creme);
 }
 
+/*CSS du footer*/
+footer{
+    width: 100%;
+    height: auto;
+    background-color: var(--pesto);
+    color: var(--craie);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+footer p{
+    width: 100%;
+    text-align: center;
+}
+
+
+/*CSS des détails*/
 h1, h2, h3{
     font-family: var(--titre);
     color: var(--tomate);
@@ -106,6 +157,28 @@ hr{
     border: solid 0.5px var(--pesto);
 }
 
+button{
+    width: 100px;
+    height: 40px;
+    background-color: var(--tomate);
+    cursor: pointer;
+    border: none;
+    border-radius: 25px;
+    margin: auto;
+    color: var(--craie);
+}
+
+button a{
+    color: var(--craie);
+    text-decoration: none;
+}
+
+button:hover{
+    background-color: var(--pesto);
+    transition: 0.3s;
+}
+
+/*CSS de Index*/
 #bienvenue{
     width: 100%;
     height: auto;
@@ -131,27 +204,6 @@ hr{
     width: 70%;
     height: auto;
     margin: 0 auto;
-}
-
-button{
-    width: 100px;
-    height: 40px;
-    background-color: var(--tomate);
-    cursor: pointer;
-    border: none;
-    border-radius: 25px;
-    margin: auto;
-    color: var(--craie);
-}
-
-button a{
-    color: var(--craie);
-    text-decoration: none;
-}
-
-button:hover{
-    background-color: var(--pesto);
-    transition: 0.3s;
 }
 
 .voir_menu{
@@ -202,6 +254,7 @@ button:hover{
     margin: auto;
 }
 
+/*CSS de Menu*/
 .menu_grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -259,6 +312,52 @@ button:hover{
     left: 60%;
 }
 
+#panier{
+    width: auto;
+    position: sticky;
+    bottom: 7%;
+    z-index: 1000;
+    justify-self: right;
+    margin-right: 20px;
+}
+
+#btn_panier{
+    width: 100%;
+    padding: 10px;
+    cursor: pointer;
+}
+
+#commande{
+    display: none;
+}
+
+#commande p{
+    margin: 15px;
+}
+
+#commande.ouvert{
+    width: 20%;
+    background-color: var(--craie);
+    display: block;
+    flex-direction: column;
+    position: fixed;
+    bottom: 12%;
+    right: 1%;
+    border: 1px solid var(--pesto);
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+#article_commande{
+    line-height: 30px;
+}
+
+#total{
+        font-weight: 600;
+        text-align: right;
+}
+
+/*CSS de Galerie*/
 .galerie_grid{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -282,15 +381,43 @@ button:hover{
     object-fit: cover;
 }
 
+#lightbox {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(36, 36, 33, 0.8);
+  justify-content: center;
+  align-items: center;
+}
+
+#imageAgrandie {
+  max-width: 85%;
+  max-height: 85%;
+}
+
+.fermer {
+  position: absolute;
+  top: 20px;
+  right: 35px;
+  color: var(--creme);
+  font-size: 40px;
+  cursor: pointer;
+}
+
 .photo:hover{
     transform: translateY(-5px);
 }
 
+/*CSS de Contact*/
 .reservation{
     background-color: var(--craie);
     max-width: 600px;
     margin: auto;
-    padding: 25px;
+    padding: 25px 25px 0px 25px;
     border-radius: 16px;
     box-shadow: 0 10px 40px rgba(0,0,0,0.07);
 }
@@ -323,7 +450,7 @@ input, select, textarea{
 }
 
 input:focus, select:focus, textarea:focus{
-    border-color: #52775d;
+    border-color: var(--pesto);
     box-shadow: 0 0 0 3px rgba(82,119,93,0.1);
 }
 
@@ -343,25 +470,52 @@ textarea{
     min-height: 110px;
 }
 
-footer{
-    width: 100%;
-    height: auto;
-    background-color: var(--tomate);
-    color: var(--craie);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 30px;
-    margin-top: 30px;
+.erreur{
+    border: 2px solid var(--tomate);
 }
 
-footer p{
-    width: 100%;
+#message_confirmation{
+    color: var(--pesto);
     text-align: center;
+    padding: 10px;
 }
-@media screen and (max-width: 768px){
+
+@media (max-width: 768px){
+    header{
+        position: relative;
+        width: 100vw;
+        gap: 30%;
+    }
+
     .logo{
         font-size: 1.8rem;
+    }
+
+    #menu_burger{
+        display: flex;
+        justify-content: center;
+    }
+
+    #nav_menu {
+        position: absolute;
+        top: 100%;
+        left: 0%;
+        width: 100vw;
+        background-color: var(--craie);
+        display: none;
+        border-top: 1px solid var(--creme);
+        border-bottom: 1px solid var(--ardoise);
+        padding-bottom: 20px;
+        z-index: 1001;
+    }
+
+    #nav_menu.ouvert {
+        display: block;
+    }
+
+    #nav_menu ul {
+        flex-direction: column;
+        gap: 25px;
     }
 
     .présentation{
@@ -392,6 +546,18 @@ footer p{
         width: 100%;
         height: 200px;
         object-fit: cover;
+    }
+
+    #commande.ouvert{
+        width: 50%;
+        background-color: var(--craie);
+        display: block;
+        position: fixed;
+        bottom: 12%;
+        right: 5%;
+        border: 1px solid var(--pesto);
+        border-radius: 15px;
+        margin-bottom: 15px;
     }
 
     .galerie_grid{

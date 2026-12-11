@@ -9,9 +9,14 @@
 <body>
     <header>
         <div class="logo">
-            <a href="accueil.html">dolce pizza</a>
+            <a href="index.html">dolce pizza</a>
         </div>
-        <nav>
+        <button id="menu_burger" aria-label="Ouvrir le menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav id="nav_menu">
             <ul>
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="menu.html">Menu</a></li>
@@ -34,8 +39,8 @@
                 </div>
                 <div class="date_heure">
                     <div class="formulaire_champ">
-                        <label for="date">Jour *</label>
-                        <input type="date" id="date" name="date" required>
+                        <label for="jour">Jour *</label>
+                        <input type="date" id="jour" name="jour" required>
                     </div>
                     <div class="formulaire_champ">
                         <label for="heure">Heure *</label>
@@ -50,10 +55,12 @@
                     <label for="message">Un message ?</label>
                     <textarea id="message" name="message" placeholder="Votre message..."></textarea>
                 </div>
-                <button type="submit" id="btn_confirmation">Confirmer ma réservation</button>
-                </div>
             </form>
+            <button id="btn_confirmation">Confirmer ma réservation</button>
+            <p id="message_confirmation"></p>
+        </div>
     </section>
+    <script src="./js/script.js"></script>
     <footer>
         <p>&copy; 2026 Dolce Pizza. Nîmes (30000), Gard.</p>
     </footer>
