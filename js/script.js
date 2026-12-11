@@ -50,10 +50,12 @@ function afficherPanier() {
 const boutonPanier = document.getElementById("btn_panier");
 const commande = document.getElementById("commande");
 
-boutonPanier.addEventListener("click", function() {
-    commande.classList.toggle("ouvert");
-    afficherPanier();
-});
+if (boutonPanier && commande) {
+    boutonPanier.addEventListener("click", function() {
+        commande.classList.toggle("ouvert");
+        afficherPanier();
+    });
+}
 
 //Lightbox
 function ouvrirLightbox(image) {
@@ -126,6 +128,11 @@ function verifierPersonnes() {
 }
 
 function verifierTout() {
+    const nomValide = verifierNom();
+    const telephoneValide = verifierTelephone();
+    const jourValide = verifierJour();
+    const heureValide = verifierHeure();
+    const personnesValides = verifierPersonnes();
     if(verifierNom() && verifierTelephone() && verifierJour() && verifierHeure() && verifierPersonnes()) {
         message.textContent = "Votre réservation est confirmée.";
     }
